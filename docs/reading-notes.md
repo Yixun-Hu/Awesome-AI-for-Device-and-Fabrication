@@ -13,7 +13,7 @@ A model can finish a layout in minutes. A technician may need days to learn whet
 | [AIDE](https://arxiv.org/abs/2612.25217) | Candidate geometry and the search strategy used under a simulation budget | Measured tensile failure of selected serpentine interconnects | Does the design also retain electrical performance over many cycles? |
 | [Yang et al.](https://www.nature.com/articles/s41467-026-68484-3) | Formulation and mechanical design of a stretchable conductor | Resistance measurements during repeated stretching | Will the same benefit persist at an electrode opening, contact pad or bonded interface? |
 
-The comparison in the first column of results and the physical demonstration may use different samples. For example, a five-model layout comparison and a successful cardiac recording establish two results. Ranking those models by the quality of the recording would require matched physical tests of each model’s output.
+The comparison in the first column of results and the physical demonstration may use different samples. For example, a six-model layout comparison and a successful cardiac recording establish two results. Ranking those models by the quality of the recording would require matched physical tests of each model’s output.
 
 ### Three measurements that answer different questions
 

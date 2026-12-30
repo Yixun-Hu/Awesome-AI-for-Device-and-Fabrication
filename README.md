@@ -12,7 +12,7 @@
 - **Benchmark evidence.** Compare industrial records in [MatIndExam](https://xiaomi-mat-core.xiaomi.com/research/materials-industry-exam), engineering review in [DeepPCB](https://github.com/arx-lab/deeppcb) and experimental feedback in [AISLE](https://arxiv.org/abs/2612.09490). What does each score establish?
 - **Self-improvement.** Read [RSI4S-Bench](https://arxiv.org/abs/2612.10785) with [Waiting for Gödel](https://arxiv.org/abs/2612.06167) to distinguish improving a solution, transferring a method and becoming better at making the next improvement.
 
-> **A distinction worth checking**　A paper can compare five models and show a working device. A comparison of fabrication performance also needs evidence that designs from each model went through comparable builds and tests. [Read the evidence matrix →](docs/reading-notes.md)
+> **A distinction worth checking**　A paper can compare several models and show a working device. A comparison of fabrication performance also needs evidence that designs from each model went through comparable builds and tests. [Read the evidence matrix →](docs/reading-notes.md)
 
 ## Contents
 
@@ -34,7 +34,7 @@ Read these three papers together. They put the model at different points in the 
 
 | Work and source | Evidence or target | What the study establishes |
 |---|---|---|
-| **[DeviceAgent](https://doi.org/10.1101/2025.10.10.681748)**<br>bioRxiv 2025 · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12632741/) | LLM · mesh electrodes | Five models tackle a mesh layout task. Researchers fabricate stretchable arrays and record cardiac field potentials. The model comparison covers layout completion, time and token use. |
+| **[DeviceAgent](https://doi.org/10.1101/2025.10.10.681748)**<br>bioRxiv 2025 · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12632741/) | LLM · mesh electrodes | Fig. 2f compares six models on layout completion. Only five had fully successful runs, which are the basis for the token and time comparisons in Fig. 2g–h. Researchers fabricate stretchable arrays and record cardiac field potentials. |
 | **[APEX](https://arxiv.org/abs/2511.02071)**<br>arXiv 2025 | Human + AI · cleanroom | The system identifies tools and process steps and flags mistakes during fabrication. Human operators make soft SEBS neural probes and demonstrate single-unit recording. |
 | **[AIDE](https://arxiv.org/abs/2612.25217)**<br>arXiv 2026 | LLM · serpentine traces | Agents optimize a serpentine interconnect using finite elements and active learning. The authors measure 121.6% stretchability on the final design. Fatigue life needs separate evidence. |
 
